@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T02:47:22.540325+00:00",
-  "report_el": "Η εικόνα σήμερα: πρώτο κόμμα η ΝΔ με εκτίμηση 25.2% και 103 έδρες (εύρος 90%: 77–130), δεύτερο η ΕΛ.Α.Σ. με 13.7%. Η πιθανότητα αυτοδυναμίας διαμορφώνεται στο 0%. Καμία μονοκομματική πλειοψηφία δεν προκύπτει στα τρέχοντα δεδομένα. Ισχυρότερος πολιτικά εφικτός σχηματισμός: ΝΔ+ΠΑΣΟΚ με 139 έδρες και πιθανότητα πλειοψηφίας 26%. Με «χαμένη ψήφο» 18.9%, το κατώφλι αυτοδυναμίας διαμορφώνεται στο 34.8% — το πρώτο κόμμα απέχει 9.6 μονάδες. Δυναμική 30 ημερών: ΠΑΣΟΚ -1.4, ΝΔ -1.3 μονάδες. Ποιότητα τεκμηρίωσης: υψηλή (συμφωνία εταιρειών 87%, 4 μετρήσεις στο 30ήμερο).",
+  "generated_at": "2026-12-05T11:35:50.756920+00:00",
+  "report_el": "Η εικόνα σήμερα: πρώτο κόμμα η ΝΔ με εκτίμηση 25.1% και 102 έδρες (εύρος 90%: 75–130), δεύτερο η ΕΛ.Α.Σ. με 13.6%. Η πιθανότητα αυτοδυναμίας διαμορφώνεται στο 0%. Καμία μονοκομματική πλειοψηφία δεν προκύπτει στα τρέχοντα δεδομένα. Ισχυρότερος πολιτικά εφικτός σχηματισμός: ΝΔ+ΠΑΣΟΚ με 137 έδρες και πιθανότητα πλειοψηφίας 25%. Με «χαμένη ψήφο» 19.3%, το κατώφλι αυτοδυναμίας διαμορφώνεται στο 34.7% — το πρώτο κόμμα απέχει 9.6 μονάδες. Δυναμική 30 ημερών: ΠΑΣΟΚ -1.4, ΝΔ -1.3 μονάδες. Ποιότητα τεκμηρίωσης: υψηλή (συμφωνία εταιρειών 87%, 4 μετρήσεις στο 30ήμερο).",
   "reference_date": "2026-06-06",
   "half_life_days": 21,
   "polls": [
@@ -122,9 +122,9 @@
   },
   "health_index": -0.146,
   "sentiment": {
-    "ND": -0.03,
-    "ELAS": -0.25,
-    "PASOK": 0.0,
+    "ND": -0.155,
+    "ELAS": -0.429,
+    "PASOK": -0.375,
     "ELPIDA": 0.0,
     "EL": 0.0,
     "KKE": 0.0,
@@ -289,11 +289,12 @@
         "name": "Achaea",
         "seats": 9,
         "alloc": {
-          "ND": 3,
+          "ND": 2,
           "ELAS": 2,
           "PASOK": 1,
           "ELPIDA": 1,
           "EL": 1,
+          "KKE": 1,
           "PE": 1
         }
       },
@@ -315,7 +316,7 @@
         "alloc": {
           "ND": 1,
           "PASOK": 1,
-          "KKE": 1
+          "EL": 1
         }
       },
       {
@@ -323,8 +324,8 @@
         "seats": 3,
         "alloc": {
           "ND": 1,
-          "PASOK": 1,
-          "KKE": 1
+          "ELAS": 1,
+          "PASOK": 1
         }
       },
       {
@@ -366,10 +367,9 @@
         "alloc": {
           "ND": 4,
           "ELAS": 2,
-          "PASOK": 1,
           "ELPIDA": 2,
           "EL": 1,
-          "KKE": 1,
+          "KKE": 2,
           "PE": 1
         }
       },
@@ -381,8 +381,8 @@
           "ELAS": 3,
           "ELPIDA": 2,
           "EL": 1,
-          "KKE": 2,
-          "PE": 3,
+          "KKE": 4,
+          "PE": 1,
           "FL": 1
         }
       },
@@ -402,9 +402,9 @@
         "name": "West Attica",
         "seats": 4,
         "alloc": {
-          "ND": 2,
+          "ND": 1,
           "ELPIDA": 1,
-          "KKE": 1
+          "KKE": 2
         }
       },
       {
@@ -412,8 +412,8 @@
         "seats": 3,
         "alloc": {
           "ND": 1,
-          "KKE": 1,
-          "FL": 1
+          "PASOK": 1,
+          "KKE": 1
         }
       },
       {
@@ -429,7 +429,7 @@
         "alloc": {
           "ND": 1,
           "PASOK": 1,
-          "KKE": 1
+          "FL": 1
         }
       },
       {
@@ -447,7 +447,7 @@
         "seats": 2,
         "alloc": {
           "ND": 1,
-          "FL": 1
+          "PASOK": 1
         }
       },
       {
@@ -455,7 +455,7 @@
         "seats": 3,
         "alloc": {
           "ND": 1,
-          "ELAS": 1,
+          "KKE": 1,
           "FL": 1
         }
       },
@@ -475,7 +475,7 @@
         "alloc": {
           "ND": 2,
           "ELAS": 1,
-          "PASOK": 1
+          "ELPIDA": 1
         }
       },
       {
@@ -522,9 +522,10 @@
         "name": "Evros",
         "seats": 4,
         "alloc": {
-          "ND": 2,
+          "ND": 1,
           "ELAS": 1,
-          "PASOK": 1
+          "PASOK": 1,
+          "ELPIDA": 1
         }
       },
       {
@@ -588,23 +589,24 @@
           "ND": 1,
           "ELAS": 1,
           "PASOK": 1,
-          "ELPIDA": 1
+          "FL": 1
         }
       },
       {
         "name": "Kastoria",
         "seats": 1,
         "alloc": {
-          "KKE": 1
+          "ND": 1
         }
       },
       {
         "name": "Kavala",
         "seats": 4,
         "alloc": {
-          "ND": 2,
+          "ND": 1,
           "ELAS": 1,
-          "PASOK": 1
+          "PASOK": 1,
+          "ELPIDA": 1
         }
       },
       {
@@ -632,7 +634,7 @@
         "alloc": {
           "ND": 1,
           "PASOK": 1,
-          "FL": 1
+          "PE": 1
         }
       },
       {
@@ -667,8 +669,8 @@
         "seats": 3,
         "alloc": {
           "ND": 1,
-          "KKE": 1,
-          "FL": 1
+          "PASOK": 1,
+          "KKE": 1
         }
       },
       {
@@ -687,8 +689,8 @@
         "alloc": {
           "ND": 2,
           "ELAS": 1,
-          "ELPIDA": 1,
-          "PE": 1
+          "PASOK": 1,
+          "ELPIDA": 1
         }
       },
       {
@@ -705,7 +707,7 @@
         "name": "Phocis",
         "seats": 1,
         "alloc": {
-          "KKE": 1
+          "ND": 1
         }
       },
       {
@@ -742,12 +744,12 @@
         "name": "Piraeus B",
         "seats": 8,
         "alloc": {
-          "ND": 3,
+          "ND": 2,
           "ELAS": 1,
           "ELPIDA": 1,
           "EL": 1,
           "KKE": 1,
-          "PE": 1
+          "PE": 2
         }
       },
       {
@@ -796,20 +798,19 @@
         "name": "Thesprotia",
         "seats": 1,
         "alloc": {
-          "EL": 1
+          "ND": 1
         }
       },
       {
         "name": "Thessaloniki A",
         "seats": 17,
         "alloc": {
-          "ND": 6,
+          "ND": 5,
           "ELAS": 3,
-          "PASOK": 2,
           "ELPIDA": 2,
-          "EL": 1,
+          "EL": 2,
           "KKE": 1,
-          "PE": 1,
+          "PE": 3,
           "FL": 1
         }
       },
@@ -833,7 +834,7 @@
           "ND": 1,
           "ELAS": 1,
           "PASOK": 1,
-          "ELPIDA": 1
+          "FL": 1
         }
       },
       {
@@ -855,12 +856,13 @@
     ],
     "state_seats": {
       "ND": 5,
-      "ELAS": 3,
+      "ELAS": 2,
       "PASOK": 2,
       "ELPIDA": 2,
       "EL": 1,
       "KKE": 1,
-      "PE": 1
+      "PE": 1,
+      "FL": 1
     },
     "method": "Βάση: Ιούνιος 2023 ανά περιφέρεια (Wikipedia) · αναλογικό swing · διπλο-αναλογική προσαρμογή (IPF). Proxies: ΕΛ.Α.Σ.→γεωγρ. ΣΥΡΙΖΑ, ΣΑΜ→γεωγρ. ΝΔ, Ελπίδα→ομοιόμορφη."
   },
@@ -876,9 +878,9 @@
     "SAM": 0.0
   },
   "effective_pct": {
-    "ND": 25.22,
-    "ELAS": 13.73,
-    "PASOK": 10.0,
+    "ND": 25.14,
+    "ELAS": 13.62,
+    "PASOK": 9.78,
     "ELPIDA": 10.38,
     "EL": 6.35,
     "KKE": 5.78,
@@ -893,10 +895,10 @@
         "short": "ΝΔ",
         "name": "Νέα Δημοκρατία",
         "color": "#1f4f9c",
-        "pct": 25.2,
-        "mean_seats": 102.7,
-        "rep_seats": 103,
-        "low90": 77,
+        "pct": 25.1,
+        "mean_seats": 101.8,
+        "rep_seats": 102,
+        "low90": 75,
         "high90": 130
       },
       {
@@ -904,9 +906,9 @@
         "short": "ΕΛ.Α.Σ.",
         "name": "ΕΛ.Α.Σ.",
         "color": "#e6a532",
-        "pct": 13.7,
-        "mean_seats": 49.7,
-        "rep_seats": 50,
+        "pct": 13.6,
+        "mean_seats": 49.4,
+        "rep_seats": 49,
         "low90": 37,
         "high90": 63
       },
@@ -915,11 +917,11 @@
         "short": "ΠΑΣΟΚ",
         "name": "ΠΑΣΟΚ – ΚΙΝΑΛ",
         "color": "#179b54",
-        "pct": 10.0,
-        "mean_seats": 36.0,
-        "rep_seats": 36,
+        "pct": 9.8,
+        "mean_seats": 35.5,
+        "rep_seats": 35,
         "low90": 24,
-        "high90": 49
+        "high90": 48
       },
       {
         "key": "ELPIDA",
@@ -927,9 +929,9 @@
         "name": "Ελπίδα",
         "color": "#c8a96b",
         "pct": 10.4,
-        "mean_seats": 37.0,
-        "rep_seats": 37,
-        "low90": 24,
+        "mean_seats": 37.6,
+        "rep_seats": 38,
+        "low90": 25,
         "high90": 51
       },
       {
@@ -938,7 +940,7 @@
         "name": "Ελληνική Λύση",
         "color": "#7aa6d6",
         "pct": 6.3,
-        "mean_seats": 22.5,
+        "mean_seats": 22.8,
         "rep_seats": 23,
         "low90": 14,
         "high90": 32
@@ -949,8 +951,8 @@
         "name": "ΚΚΕ",
         "color": "#c8202a",
         "pct": 5.8,
-        "mean_seats": 20.4,
-        "rep_seats": 20,
+        "mean_seats": 20.7,
+        "rep_seats": 21,
         "low90": 12,
         "high90": 30
       },
@@ -960,8 +962,8 @@
         "name": "Πλεύση Ελευθερίας",
         "color": "#7d4a98",
         "pct": 6.0,
-        "mean_seats": 21.4,
-        "rep_seats": 21,
+        "mean_seats": 22.0,
+        "rep_seats": 22,
         "low90": 13,
         "high90": 31
       },
@@ -971,10 +973,10 @@
         "name": "Φωνή Λογικής",
         "color": "#2b333f",
         "pct": 3.6,
-        "mean_seats": 10.3,
+        "mean_seats": 10.2,
         "rep_seats": 10,
         "low90": 0,
-        "high90": 20
+        "high90": 21
       },
       {
         "key": "SAM",
@@ -988,8 +990,8 @@
         "high90": 0
       }
     ],
-    "self_sufficiency": 0.0005,
-    "first_seats_low90": 77,
+    "self_sufficiency": 0.0015,
+    "first_seats_low90": 76,
     "first_seats_high90": 130,
     "parties_in_parliament": 8,
     "coalitions": [
@@ -1002,8 +1004,8 @@
           "ΝΔ",
           "ΠΑΣΟΚ"
         ],
-        "mean_seats": 138.7,
-        "p_majority": 0.262,
+        "mean_seats": 137.3,
+        "p_majority": 0.2465,
         "feasible": true
       },
       {
@@ -1017,8 +1019,8 @@
           "ΕΛ",
           "ΦΛ"
         ],
-        "mean_seats": 135.5,
-        "p_majority": 0.203,
+        "mean_seats": 134.8,
+        "p_majority": 0.1995,
         "feasible": true
       },
       {
@@ -1030,8 +1032,8 @@
           "ΝΔ",
           "ΕΛ"
         ],
-        "mean_seats": 125.2,
-        "p_majority": 0.0615,
+        "mean_seats": 124.6,
+        "p_majority": 0.057,
         "feasible": true
       },
       {
@@ -1045,24 +1047,9 @@
           "ΠΑΣΟΚ",
           "ΕΛΠΙΔΑ"
         ],
-        "mean_seats": 122.7,
-        "p_majority": 0.02,
+        "mean_seats": 122.5,
+        "p_majority": 0.023,
         "feasible": true
-      },
-      {
-        "members": [
-          "ND",
-          "ELAS",
-          "PASOK"
-        ],
-        "labels": [
-          "ΝΔ",
-          "ΕΛ.Α.Σ.",
-          "ΠΑΣΟΚ"
-        ],
-        "mean_seats": 188.4,
-        "p_majority": 0.9995,
-        "feasible": false
       },
       {
         "members": [
@@ -1075,40 +1062,55 @@
           "ΕΛ.Α.Σ.",
           "ΕΛΠΙΔΑ"
         ],
-        "mean_seats": 189.3,
-        "p_majority": 0.9985,
+        "mean_seats": 188.8,
+        "p_majority": 0.998,
         "feasible": false
       },
       {
         "members": [
           "ND",
           "ELAS",
-          "EL"
+          "PASOK"
         ],
         "labels": [
           "ΝΔ",
           "ΕΛ.Α.Σ.",
-          "ΕΛ"
+          "ΠΑΣΟΚ"
         ],
-        "mean_seats": 174.9,
-        "p_majority": 0.958,
+        "mean_seats": 186.7,
+        "p_majority": 0.9975,
+        "feasible": false
+      },
+      {
+        "members": [
+          "ND",
+          "PASOK",
+          "ELPIDA"
+        ],
+        "labels": [
+          "ΝΔ",
+          "ΠΑΣΟΚ",
+          "ΕΛΠΙΔΑ"
+        ],
+        "mean_seats": 175.0,
+        "p_majority": 0.9525,
         "feasible": false
       }
     ],
     "banzhaf": {
-      "ND": 0.2735,
-      "ELAS": 0.0991,
-      "PASOK": 0.2327,
-      "ELPIDA": 0.0986,
-      "EL": 0.1312,
+      "ND": 0.2685,
+      "ELAS": 0.1017,
+      "PASOK": 0.2303,
+      "ELPIDA": 0.1014,
+      "EL": 0.131,
       "KKE": 0.0,
-      "PE": 0.0889,
-      "FL": 0.076,
+      "PE": 0.0898,
+      "FL": 0.0773,
       "SAM": 0.0
     },
     "majority_math": {
-      "wasted_share": 18.9,
-      "majority_need_pct": 34.8,
+      "wasted_share": 19.3,
+      "majority_need_pct": 34.7,
       "majority_gap": 9.6
     },
     "n_sims": 2000
